@@ -6,7 +6,7 @@
 https://webcomic.icu
 
 ### 当前可用地址
-https://boylovemh.fun
+https://webcomic.cyou
 
 ***
 
